@@ -13,3 +13,6 @@
 /Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.pdb
 /Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.genruntimeconfig.cache
 /Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ref/ConsoleApp.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.csproj.CopyComplete

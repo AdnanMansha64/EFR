@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "xRKG7KTDgG3E/l8R09RlL9c0hdTpo3VdoKoshUo7/t4Ue7WZ2honurol2gjS0k2L19RcujEgZiobRvoXNeqjYA==",
+  "dgSpecHash": "dpnGUk1diFRL9Tj+3gZRnkSzIdtt2/HB2ap729PKX29mKJdrnNT/j02kCC0etFxPtPpxL1B8+pNKqPl32H1o3w==",
   "success": true,
   "projectFilePath": "/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/ConsoleApp.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/adnanmansha/.nuget/packages/microsoft.extensions.dependencyinjection/7.0.0/microsoft.extensions.dependencyinjection.7.0.0.nupkg.sha512",
+    "/Users/adnanmansha/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/7.0.0/microsoft.extensions.dependencyinjection.abstractions.7.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
