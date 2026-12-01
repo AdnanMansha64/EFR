@@ -1,0 +1,15 @@
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/ConsoleApp
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/ConsoleApp.deps.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/ConsoleApp.runtimeconfig.json
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/ConsoleApp.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/bin/Debug/net7.0/ConsoleApp.pdb
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.csproj.AssemblyReference.cache
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.AssemblyInfoInputs.cache
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.AssemblyInfo.cs
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.csproj.CoreCompileInputs.cache
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/refint/ConsoleApp.dll
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.pdb
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ConsoleApp.genruntimeconfig.cache
+/Users/adnanmansha/Documents/A/Adnan/ASP.NET/EFR/EFR/ConsoleApp/ConsoleApp/obj/Debug/net7.0/ref/ConsoleApp.dll
