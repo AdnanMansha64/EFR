@@ -18,20 +18,17 @@ namespace ConsoleApp.Services
             // Business validation
             if (string.IsNullOrWhiteSpace(name))
             {
-                throw new ArgumentException(
-                    "Student name cannot be empty.");
+                throw new ArgumentException("Student name cannot be empty.");
             }
 
             if (string.IsNullOrWhiteSpace(email))
             {
-                throw new ArgumentException(
-                    "Email cannot be empty.");
+                throw new ArgumentException("Email cannot be empty.");
             }
 
             if (!email.Contains("@"))
             {
-                throw new ArgumentException(
-                    "Invalid email address.");
+                throw new ArgumentException("Invalid email address.");
             }
 
             // Create student
