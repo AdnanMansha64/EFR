@@ -1,5 +1,31 @@
 ﻿<Properties StartupConfiguration="{E5EB9B48-59AE-4743-8A00-7A1E2123239C}|Default">
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
   <MultiItemStartupConfigurations />
-  <MonoDevelop.Ide.ItemProperties.WebApp FirstBuild="True" />
+  <MonoDevelop.Ide.ItemProperties.WebApp PreferredExecutionTarget="/Applications/Google Chrome.app" />
   <MonoDevelop.Ide.ItemProperties.ConsoleApp PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.StudentManagement FirstBuild="True" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="../WebApp/WebApp.csproj">
+    <Files>
+      <File FileName="../WebApp/Views/Student/Edit.cshtml" Line="5" Column="39" />
+      <File FileName="../WebApp/Views/Student/Create.cshtml" Line="1" Column="1" />
+      <File FileName="../WebApp/Views/Student/Details.cshtml" Line="21" Column="5" />
+      <File FileName="../WebApp/Views/Student/Delete.cshtml" Line="10" Column="46" />
+      <File FileName="../WebApp/Views/_ViewImports.cshtml" Line="5" Column="1" />
+      <File FileName="../WebApp/Views/Shared/_Layout.cshtml" Line="1" Column="1" />
+      <File FileName="../WebApp/Views/Shared/_ValidationScriptsPartial.cshtml" Line="1" Column="1" />
+      <File FileName="../WebApp/Views/_ViewStart.cshtml" Line="1" Column="1" />
+      <File FileName="../WebApp/WebApp.csproj" Line="20" Column="15" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="ConsoleApp" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
 </Properties>
